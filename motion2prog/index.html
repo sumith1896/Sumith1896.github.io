@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>motion2prog</title>
+  <link rel="shortcut icon" href="static/favicon.ico"/>
+  <link rel="stylesheet" type="text/css" href="static/style.css">
+</head>
+
+<body>
+
+<div id='container'>
+	<div id='title'><h1>Hierarchical Motion Understanding via Motion Programs</h1></div>
+	<div id='conf'><h2>CVPR 2021</h2></div>
+
+  <div id='authors'>
+    
+		<ul>
+			<li><a href="https://cs.stanford.edu/~sumith" class="author">Sumith Kulal &#9733; &#9830;</a></li>
+      <li><a href="https://jiayuanm.com/" class="author">Jiayuan Mao &#9733; &#167; </a></li>
+      <li><a href="https://theory.stanford.edu/~aiken/" class="author">Alex Aiken &#9830;</a></li>
+      <li><a href="https://jiajunwu.com/" class="author">Jiajun Wu &#9830;</a></li>
+		</ul>
+		<p id="affiliation">
+      &#9830; Stanford University 
+      &#167; MIT
+      &#9733; Equal contributions
+    </p>
+	</div>
+
+
+	<div align='center'>
+    <video autoplay loop muted inline id='teaser_figure' class="teaser_figure">
+      <source src="static/teaser_final.mp4" type="video/mp4" alt="motion2prog overview">
+    </video>
+  </div>
+
+	<div class="sect">
+        <span class="keyword">Abstract:</span>
+        Current approaches to video analysis of human motion focus on raw pixels or keypoints as the basic 
+        units of reasoning. We posit that adding higher-level motion primitives, which can capture natural 
+        coarser units of motion such as <em>backswing</em> or <em>follow-through</em>, can be used to improve 
+        downstream analysis tasks. This higher level of abstraction can also capture key features, such as 
+        loops of repeated primitives, that are currently inaccessible at lower levels of representation. We 
+        therefore introduce Motion Programs, a neuro-symbolic, program-like representation that expresses 
+        motions as a composition of high-level primitives. We also present a system for automatically inducing 
+        motion programs from videos of human motion and for leveraging motion programs in video synthesis. 
+        Experiments show that motion programs can accurately describe a diverse set of human motions and the 
+        inferred programs contain semantically meaningful motion primitives, such as arm swings and jumping 
+        jacks. Our representation also benefits downstream tasks such as video interpolation and video prediction 
+        and outperforms off-the-shelf models. We further demonstrate how these programs can detect diverse 
+        kinds of repetitive motion and facilitate interactive video editing.     
+    </div>
+    
+    <div id="links">
+        <ul>
+            <li><a href="https://arxiv.org/abs/2104.11216" class="keyword">Paper</a> (PDF, 9.3MB)</li>
+            <li><a href="https://www.youtube.com/watch?v=EKP2BIRlaXQ" class="keyword">Short Talk</a> </li>
+            <li><a href="https://www.youtube.com/watch?v=OpyY-s0LKAs" class="keyword">Long Talk</a> </li>
+            <li><a href="https://github.com/Sumith1896/motion2prog_release" class="keyword">Code</a> </li>
+            <li><p class='keyword'>Citation</p></li>
+        </ul>
+    </div>
+
+  <pre id="bib">
+@article{motion2prog2021,
+    Author = {Sumith Kulal and Jiayuan Mao and Alex Aiken and Jiajun Wu},
+    Title = {Hierarchical Motion Understanding via Motion Programs},
+    booktitle={CVPR},
+    year={2021},
+}</pre>
+
+  <hr>
+
+  <div class="sect" align="middle">
+    <span class="keyword">Video</span><br>
+    <div><iframe id='video_figure' src="https://www.youtube.com/embed/EKP2BIRlaXQ" allowfullscreen class="video_figure"></iframe></div>
+
+	<hr>
+
+  <div class="sect" align="middle">
+    <span class="keyword">Examples of synthesized motion primitives</span><br>
+    <div id="example"><img src="static/primf.png" width="100%"/></div>
+    <p align='left'><span class="keyword">Fig. 1:</span> a) This golf swing has three primitives: back-swing, pause and down-swing. 
+    b) The squats sequence has a similar repeating subsequence of three primitives: squating down, standing up and 
+    a brief rest in the standing pose.</p>
+
+   <hr>
+
+
+  <div class="sect" align="middle">
+    <span class="keyword">Illustration of rolling up repetitive statements</span><br><br>
+    <div id="example" align="middle"><img src="static/loops.png" width="100%"/></div>
+    <p align='left'><span class="keyword">Fig. 2:</span> Illustration of rolling up 6 repetitive (alternating) statements into a 
+    for-loop of body size 2. We first translate concrete primitives to deterministic abstract primitives and then 
+    synthesize for-loops with probabilistic primitives in the body. Concrete primitives are sampled from the 
+    probabilistic abstract primitives during execution.</p>
+
+	<hr>
+
+  <div class="sect" align="left">
+    <span class="keyword">Acknowledgements:</span>
+    We thank Karan Chadha, Shivam Garg and Shubham Goel for helpful discussions. This work is in part supported 
+    by Magic Grant from the Brown Institute for Media Innovation, the Samsung Global Research Outreach (GRO) 
+    Program, Autodesk, Amazon Web Services, and Stanford HAI for AWS Cloud Credits.
+  </div>
+
+</div>
+</body>
+</html>
+

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>motion-concepts</title>
+  <link rel="shortcut icon" href="static/favicon.ico"/>
+  <link rel="stylesheet" type="text/css" href="static/style.css">
+</head>
+
+<body>
+
+<div id='container'>
+	<div id='title'><h1>Programmatic Concept Learning for Human Motion Description and Synthesis</h1></div>
+	<div id='conf'><h2>CVPR 2022</h2></div>
+
+  <div id='authors'>
+    
+		<ul>
+			<li><a href="https://cs.stanford.edu/~sumith" class="author">Sumith Kulal &#9733; &#9830;</a></li>
+      <li><a href="https://jiayuanm.com/" class="author">Jiayuan Mao &#9733; &#167; </a></li>
+      <li><a href="https://theory.stanford.edu/~aiken/" class="author">Alex Aiken &#9734; &#9830;</a></li>
+      <li><a href="https://jiajunwu.com/" class="author">Jiajun Wu &#9734; &#9830;</a></li>
+		</ul>
+		<p id="affiliation">
+      &#9830; Stanford University 
+      &#167; MIT
+      &#9733; &#9734; Equal contributions
+    </p>
+	</div>
+
+
+	<div align='center'>
+     <img inline id='teaser_figure' class="teaser_figure" src="static/teaser_final.png" width="100%"/>
+  </div>
+
+
+
+	<div class="sect">
+        <span class="keyword">Abstract:</span>
+        We introduce Programmatic Motion Concepts, a hierarchical motion representation 
+        for human actions that captures both low-level motion and high-level description 
+        as motion concepts. This representation enables human motion description, 
+        interactive editing, and controlled synthesis of novel video sequences within a 
+        single framework. We present an architecture that learns this concept 
+        representation from paired video and action sequences in a semi-supervised 
+        manner. The compactness of our representation also allows us to present a 
+        low-resource training recipe for data-efficient learning. By outperforming 
+        established baselines, especially in the small data regime, we demonstrate the 
+        efficiency and effectiveness of our framework for multiple  applications. 
+    </div>
+    
+    <div id="links">
+        <ul>
+            <li><a href="./static/motion-concepts.pdf" class="keyword">Paper</a> (PDF, 2.6MB)</li>
+            <li><a href="./static/motion-concepts-supp.pdf" class="keyword">Supplementary</a> (PDF, 0.3MB)</li>
+            <!-- <li><a href="https://www.youtube.com/watch?v=EKP2BIRlaXQ" class="keyword">Short Talk</a> </li>
+            <li><a href="https://www.youtube.com/watch?v=OpyY-s0LKAs" class="keyword">Long Talk</a> </li> -->
+            <li><a href="./static/moticon.zip" class="keyword">Data</a> (ZIP, 11.1KB) (version 1.0) </li> 
+            <!-- <li><a href="" class="keyword">Talk</a> </li>  -->
+            <li><p class='keyword'>Citation</p></li>
+        </ul>
+    </div>
+
+  <pre id="bib">
+@article{motionconcepts2022,
+    Author={Sumith Kulal and Jiayuan Mao and Alex Aiken and Jiajun Wu},
+    Title={Programmatic Concept Learning for Human Motion Description and Synthesis},
+    booktitle={CVPR},
+    year={2022},
+}</pre>
+
+  <hr>
+
+  <div class="sect" class="video-container" align="middle">
+    <span class="keyword">Video</span><br>
+    <div><iframe id='video_figure' width="100%" src="https://www.youtube.com/embed/B91IhTbUFgc" allowfullscreen class="video_figure"></iframe></div>
+	<hr>
+
+  <div class="sect" align="middle">
+    <span class="keyword">Application: Video Description (recognizing and localizing concepts)</span><br>
+    <div id="example"><video autoplay loop muted inline width="100%">
+      <source src="static/desc.mp4" type="video/mp4" alt="video description overview">
+    </video></div>
+    <p align='left'><span class="keyword">Fig. 1:</span> Here the task is to accurately recognize and localize concept instances in an 
+      input video. A visualization of the localized concept intervals for a sample is shown here. 
+    Different colors denote different intervals located by the models. The localized intervals from our model aligns closely with the 
+  ground-truth.</p>
+
+   <hr>
+
+   <div class="sect" align="middle">
+    <span class="keyword">Application: Controlled Video Synthesis (synthesizing from input descriptions)</span><br>
+    <div id="example"><video autoplay loop muted inline width="100%">
+      <source src="static/synt.mp4" type="video/mp4" alt="video description overview">
+    </video></div>
+    <p align='left'><span class="keyword">Fig. 2:</span> Here the task is to generate realistic motion and video sequences by prompting
+      a description. The input prompt for the above samples is 63 repetitions of jumping jacks. We observe that both the baseline
+      models produce unnatural motion. On the right is our synthesized video which looks more realistic and representative of the
+      input description.</p>
+
+   <hr>
+
+   <div class="sect" align="middle">
+    <span class="keyword">Application: Interactive Video Manipulation</span><br>
+    <div id="example"><video autoplay loop muted inline width="100%">
+      <source src="static/edit.mp4" type="video/mp4" alt="video description overview">
+    </video></div>
+    <p align='left'><span class="keyword">Fig. 3:</span> Here the task is to do interactive video manipulation. On the left, we have an 
+    input video and the detected poses and the shown edits have been applied resulting in the output video on right. Here we 
+     perform both low-level edits such as slowing down descent of every repetition and high-level edits such as adding an extra repetition 
+     of jumping jacks and two repetitions of different concept high knees.  </p>
+
+   <hr>
+  
+  <div class="sect" align="left">
+    <span class="keyword">Acknowledgements:</span>
+    We thank Shivam Garg, Maneesh Agrawala and Juan Carlos Niebles for helpful discussions. This work is in part supported by a Magic Grant from the Brown Institute for Media Innovation, the Toyota Research Institute, Stanford HAI, Samsung, IBM, Salesforce, Amazon, and the Stanford Aging and Ethnogeriatrics (SAGE) Research Center under NIH/NIA grant P30 AG059307. The SAGE Center is part of the Resource Centers for Minority Aging Research (RCMAR) Program led by the National Institute on Aging (NIA) at the National Institutes of Health (NIH). Its contents are solely the responsibility of the authors and does not necessarily represent the official views of the NIA or the NIH.}
+  </div>
+
+</div>
+</body>
+</html>
+
